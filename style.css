@@ -2,3 +2,5 @@
 
 .machine{display:block;max-width:230px;width:70%;height:auto;margin:0 auto}.silhouette{display:inline-block;filter:grayscale(1) brightness(0);opacity:.3}.profile-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 
+
+.card-image{display:block;width:100%;max-width:300px;max-height:190px;object-fit:contain;border-radius:12px;margin:0 auto}.card .card-image{height:85px}
