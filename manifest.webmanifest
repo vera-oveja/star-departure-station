@@ -5,19 +5,19 @@
   "scope": "./",
   "display": "standalone",
   "background_color": "#fff8ef",
-  "theme_color": "#fff5e4",
+  "theme_color": "#fff8ef",
   "icons": [
     {
       "purpose": "any",
-      "sizes": "192x192",
-      "src": "launcher-192.png",
-      "type": "image/png"
+      "type": "image/png",
+      "src": "launcher-v2-192.png",
+      "sizes": "192x192"
     },
     {
       "purpose": "any",
-      "sizes": "512x512",
-      "src": "launcher-512.png",
-      "type": "image/png"
+      "type": "image/png",
+      "src": "launcher-v2-512.png",
+      "sizes": "512x512"
     }
   ]
 }
